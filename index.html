@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Image Gallery</h1>
+
+    <div class="filter-buttons">
+        <button onclick="filterImages('all')">All</button>
+        <button onclick="filterImages('nature')">Nature</button>
+        <button onclick="filterImages('cars')">Cars</button>
+        <button onclick="filterImages('tech')">Technology</button>
+    </div>
+
+    <div class="gallery">
+
+        <div class="image nature">
+            <img src="images/img1.jpg" alt="">
+        </div>
+
+        <div class="image cars">
+            <img src="images/img2.jpg" alt="">
+        </div>
+
+        <div class="image tech">
+            <img src="images/img3.jpg" alt="">
+        </div>
+
+        <div class="image nature">
+            <img src="images/img4.jpg" alt="">
+        </div>
+
+        <div class="image cars">
+            <img src="images/img5.jpg" alt="">
+        </div>
+
+        <div class="image tech">
+            <img src="images/img6.jpg" alt="">
+        </div>
+
+        <div class="image nature">
+            <img src="images/img7.jpg" alt="">
+        </div>
+
+        <div class="image cars">
+            <img src="images/img8.jpg" alt="">
+        </div>
+
+        <div class="image tech">
+            <img src="images/img9.jpg" alt="">
+        </div>
+
+    </div>
+
+    <!-- Lightbox -->
+
+    <div id="lightbox">
+        <span id="closeBtn">&times;</span>
+
+        <button id="prevBtn">&#10094;</button>
+
+        <img id="lightboxImg">
+
+        <button id="nextBtn">&#10095;</button>
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
